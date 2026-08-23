@@ -19,7 +19,7 @@ The R3 Rover is an automated two wheeled PLA plastic robot designed with object 
 | Servo motor | 1 | Sensor postioning |
 | HCSRO4 Ultrasonic sensor | 1 | Distance measurement |
 | OLED SH1106 | 1 | Display |
-| 7.4 V Li-ion battery | 1 | Power |
+| 7.4 V Li-ion battery | 1 | Power Source |
 | LM2596 DC-DC converter | 1 | Voltage regulation |
 | Custom Board | 1 | Distributing power |
 | ... | ... | ... |
