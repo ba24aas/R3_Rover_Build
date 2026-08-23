@@ -1,4 +1,4 @@
-# R3_Autonomous_Robot_Build
+# R3 Rover Build
 Modular autonomous robot with ultrasonic scanning and object avoidance capabilities
 
 # Overview
