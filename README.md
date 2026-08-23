@@ -16,13 +16,13 @@ The R3 Rover is an automated two wheeled PLA plastic robot designed with object 
 |---|---:|---|
 | Arduino Uno | 1 | Main controller |
 | Stepper motors | 2 | Drive system |
-| Servo motor | 1 | Sensor positioning |
+| Servo motor | 1 | Sensor postioning |
 | HCSRO4 Ultrasonic sensor | 1 | Distance measurement |
 | OLED SH1106 | 1 | Display |
 | 7.4 V Li-ion battery | 1 | Power |
 | LM2596 DC-DC converter | 1 | Voltage regulation |
-| custom power distribution board| 1 | distributing power |
+| custom power distribution board| 1 | Distributing power |
 | ... | ... | ... |
 
 ### Software and Libraries
-The rover uses the Arduino IDE 
+The rover uses the Arduino IDE software with the U8g2, and Adafruit GFX libraries. Custom libraries can be found above.
