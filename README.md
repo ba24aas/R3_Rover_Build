@@ -6,7 +6,7 @@ The R3 Rover is an automated two wheeled PLA plastic robot designed with modular
 
 ### Future Updates
 - A new drive-train library model will be used to replace the existing move rover library
-- The main firmware and functions will be rewritten using milli
+- The main firmware and functions will be rewritten using millis()
 - The chassis will be re-modelled splitting hardware functions into modules
 
 ## Features
