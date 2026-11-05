@@ -1,7 +1,8 @@
 # R3 Rover Build
 Autonomous robot with modularity and object avoidance capabilities in mind
 
-<img width="1196" height="888" alt="R3_Rover" src="https://github.com/user-attachments/assets/f5c9d09c-34de-4776-948e-e47c869b0726" />
+<img width="1338" height="690" alt="R3_Rover" src="https://github.com/user-attachments/assets/edb4ef28-a40e-4384-8038-4976a5dc0cd1" />
+
 
 
 # Overview
