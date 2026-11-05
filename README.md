@@ -1,5 +1,8 @@
 # R3 Rover Build
-Autonomous robot with modularity and object avoidance capabilities in mind 
+Autonomous robot with modularity and object avoidance capabilities in mind
+
+<img width="1196" height="888" alt="R3_Rover" src="https://github.com/user-attachments/assets/f5c9d09c-34de-4776-948e-e47c869b0726" />
+
 
 # Overview
 The R3 Rover is an automated two wheeled PLA plastic robot designed with modularity and object avoidance capabilities in mind. Its main objective although not limited to, is to calculate the perimeter of a room using ultrasonic data and display the results on an OLED display. The rover is designed using simple hobby electronic components controlled using the Arduino UNO R3.
